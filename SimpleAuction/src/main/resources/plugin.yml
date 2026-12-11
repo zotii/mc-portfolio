@@ -1,0 +1,27 @@
+name: SimpleAuction
+version: '${version}'
+main: ua.portfolio.simpleauction.SimpleAuctionPlugin
+api-version: '26.3'
+description: Player Auction House (/ah) with SQLite ItemStack serialization, atomic anti-dupe, pagination, taxes, and Vault integration
+authors: [BeastsT]
+softdepend: [Vault, SimpleEconomy, PlaceholderAPI]
+
+commands:
+  ah:
+    description: Open the Auction House, sell items, search, or manage listings
+    aliases: [auction, auctionhouse]
+    usage: /<command> [sell <price>|search <query>|expired|listings|stats|reload]
+
+permissions:
+  simpleauction.use:
+    description: Allows browsing /ah, buying items, and claiming expired items
+    default: true
+  simpleauction.sell:
+    description: Allows listing items with /ah sell <price>
+    default: true
+  simpleauction.admin:
+    description: Allows reloading SimpleAuction and removing any listing
+    default: op
+    children:
+      simpleauction.use: true
+      simpleauction.sell: true

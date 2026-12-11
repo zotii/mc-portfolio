@@ -1,0 +1,62 @@
+prefix: "<dark_gray>[<gold>CapturePoints<dark_gray>] <reset>"
+
+no-permission: "<prefix>&cYou do not have permission to do that."
+player-only: "<prefix>&cThis command can only be executed by a player."
+unknown-subcommand: "<prefix>&cUnknown subcommand. Use &e/cp help&c."
+
+invalid-name: "<prefix>&cInvalid name '&e{name}&c'. Use 1-32 alphanumeric characters, '_' or '-'."
+invalid-color: "<prefix>&cInvalid team color '&e{color}&c'. Valid: &fRED, BLUE, GREEN, YELLOW, WHITE, AQUA, PURPLE, PINK, GOLD, DARK_RED, DARK_BLUE, DARK_GREEN, GRAY&c."
+player-not-found: "<prefix>&cPlayer '&e{player}&c' could not be found."
+
+point-created: "<prefix>&aCreated capture point &e{point} &aat &7({world}: {x}, {y}, {z}, radius {radius})&a."
+point-already-exists: "<prefix>&cCapture point '&e{point}&c' already exists."
+point-not-found: "<prefix>&cCapture point '&e{point}&c' was not found."
+point-deleted: "<prefix>&aDeleted capture point &e{point}&a."
+no-points: "<prefix>&7No capture points have been created yet."
+list-header: "<prefix>&6Capture Points:"
+list-entry: "&7- &e{point} &8[&f{world} {x}, {y}, {z}&8] &7r=&f{radius} &7Owner: {color}{owner} &7({state})"
+
+team-created: "<prefix>&aCreated team {color}{team}&a."
+team-already-exists: "<prefix>&cTeam '&e{team}&c' already exists."
+team-not-found: "<prefix>&cTeam '&e{team}&c' was not found."
+team-deleted: "<prefix>&aDeleted team &e{team}&a and cleared its point ownership."
+no-teams: "<prefix>&7No teams have been created yet."
+team-list-header: "<prefix>&6Teams:"
+team-list-entry: "&7- {color}{team} &7| Members: &f{members} &7| Score: &e{score}"
+
+team-joined: "<prefix>&aYou joined team {color}{team}&a."
+team-joined-other: "<prefix>&aAdded &e{player} &ato team {color}{team}&a."
+team-already-in: "<prefix>&7Player &e{player} &7is already on team {color}{team}&7."
+team-left: "<prefix>&aYou left team &e{team}&a."
+team-left-other: "<prefix>&aRemoved &e{player} &afrom team &e{team}&a."
+team-not-in: "<prefix>&c{player} is not currently in any team."
+
+top-header: "<prefix>&6=== Team Leaderboard ==="
+top-entry: "&e#{rank} {color}{team} &7- &f{score} pts &8({members} members)"
+
+reload-success: "<prefix>&aReloaded CapturePoints configuration and messages."
+
+capture-started: "<prefix>{color}{team} &7started capturing &e{point}&7!"
+capture-neutralizing: "<prefix>{color}{team} &7is neutralizing &e{point}&7!"
+point-neutralized: "<prefix>&e{point} &7has been neutralized by {color}{team}&7!"
+capture-completed: "<prefix>{color}{team} &acaptured &e{point}&a!"
+contested: "<prefix>&e{point} &cis now CONTESTED!"
+
+usage-create: "<prefix>&cUsage: &e/cp create <name>"
+usage-delete: "<prefix>&cUsage: &e/cp delete <name>"
+usage-team-create: "<prefix>&cUsage: &e/cp team create <name> [color]"
+usage-team-delete: "<prefix>&cUsage: &e/cp team delete <name>"
+usage-team-join: "<prefix>&cUsage: &e/cp team join <team> [player]"
+
+help-header: "<prefix>&6CapturePoints Commands:"
+help-lines:
+  - "&e/cp list &7- List all capture points"
+  - "&e/cp top &7- Show team score leaderboard"
+  - "&e/cp team list &7- List all teams"
+  - "&e/cp team join <team> [player] &7- Join a team"
+  - "&e/cp team leave [player] &7- Leave a team"
+  - "&e/cp create <name> &7- Create capture point at your location"
+  - "&e/cp delete <name> &7- Delete a capture point"
+  - "&e/cp team create <name> [color] &7- Create a team"
+  - "&e/cp team delete <name> &7- Delete a team"
+  - "&e/cp reload &7- Reload config and messages"

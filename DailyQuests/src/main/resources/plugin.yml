@@ -1,0 +1,23 @@
+name: DailyQuests
+version: '${version}'
+main: ua.portfolio.dailyquests.DailyQuestsPlugin
+api-version: '26.3'
+description: Daily and weekly quest board GUI with anti-farm tracking, SQLite storage, and Vault rewards
+authors: [BeastsT]
+softdepend: [Vault, SimpleEconomy, PlaceholderAPI]
+
+commands:
+  quests:
+    description: Open the daily & weekly quest board or manage quests
+    aliases: [quest, dq]
+    usage: /<command> [list|top|reset|addprogress|reload]
+
+permissions:
+  dailyquests.use:
+    description: Allows opening /quests, viewing progress, and claiming rewards
+    default: true
+  dailyquests.admin:
+    description: Allows resetting quest progress, adding progress, and reloading config
+    default: op
+    children:
+      dailyquests.use: true

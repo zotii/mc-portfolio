@@ -1,0 +1,41 @@
+prefix: "<dark_gray>[<light_purple>SimpleCrates<dark_gray>] <reset>"
+
+no-permission: "<prefix>&cYou do not have permission to do that."
+player-only: "<prefix>&cThis command can only be used by a player."
+crate-not-found: "<prefix>&cCrate '&e{crate}&c' does not exist."
+invalid-amount: "<prefix>&cAmount must be a positive whole number."
+player-not-found: "<prefix>&cPlayer '&e{player}&c' could not be found."
+
+usage-crate: "<prefix>&eUsage: &7/crate <list|keys|preview|open|givekey|setblock|delblock|reload>"
+usage-givekey: "<prefix>&eUsage: &7/crate givekey <player> <crate> [amount] [physical|virtual]"
+usage-preview: "<prefix>&eUsage: &7/crate preview <crate>"
+usage-open: "<prefix>&eUsage: &7/crate open <crate>"
+usage-setblock: "<prefix>&eUsage: &7/crate setblock <crate>"
+
+crate-list-header: "<prefix>&6Available Crates:"
+crate-list-entry: "&7- &e{id} &8({name}&8) &7- &f{rewards} rewards"
+
+keys-header: "<prefix>&6Virtual Keys for &e{player}&6:"
+keys-entry: "&7- {name}&7: &a{amount}"
+keys-empty: "<prefix>&7{player} has no virtual crate keys."
+
+givekey-sender: "<prefix>&aGave &e{amount}x &a{mode} key(s) for {crate}&a to &e{player}&a."
+givekey-target: "<prefix>&aYou received &e{amount}x &a{mode} key(s) for {crate}&a!"
+no-key: "<prefix>&cYou need a key for {crate}&c to open it! (Left-click to preview)"
+already-spinning: "<prefix>&cYou are already opening a crate!"
+
+reward-won: "<prefix>&aYou won {reward}&a from {crate}&a!"
+reward-broadcast: "<prefix>&e{player} &7won {reward} &7from {crate}&7!"
+inventory-full-drop: "<prefix>&eYour inventory was full, so reward items were dropped at your feet."
+
+block-bound: "<prefix>&aBound target block to {crate}&a."
+block-removed: "<prefix>&aRemoved crate binding from target block."
+no-target-block: "<prefix>&cLook at a solid block within 6 blocks first."
+block-not-crate: "<prefix>&cThat block is not bound to any crate."
+block-protected: "<prefix>&cCrate blocks are protected! Sneak as admin to break."
+
+reload-success: "<prefix>&aReloaded SimpleCrates configuration and messages."
+
+daily-disabled: "<prefix>&cDaily rewards are currently disabled."
+daily-cooldown: "<prefix>&cYou already claimed your daily reward! Next claim in &e{remaining}&c."
+daily-claimed: "<prefix>&aClaimed {name}&a (Day &e{day}&a streak)!"

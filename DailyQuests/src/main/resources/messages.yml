@@ -1,0 +1,28 @@
+prefix: "<dark_gray>[<gold>DailyQuests<dark_gray>] <reset>"
+
+no-permission: "<prefix>&cYou do not have permission to do that."
+player-only: "<prefix>&cThis command can only be used by a player."
+player-not-found: "<prefix>&cPlayer '&e{player}&c' has never joined this server."
+quest-not-found: "<prefix>&cQuest '&e{quest}&c' was not found."
+invalid-amount: "<prefix>&cAmount must be a positive integer."
+
+usage-reset: "<prefix>&eUsage: &7/quests reset <player> [questId|all]"
+usage-addprogress: "<prefix>&eUsage: &7/quests addprogress <player> <questId> <amount>"
+
+quest-completed: "<prefix>&aQuest ready to claim: {quest}&a! Open &e/quests &ato collect your reward."
+quest-claimed: "<prefix>&aClaimed reward for {quest}&a! (&e+${money}&a)"
+quest-already-claimed: "<prefix>&7You already claimed this quest for the current period."
+quest-not-ready: "<prefix>&cQuest progress: &e{progress}/{goal}&c. Keep going!"
+collect-delivered: "<prefix>&aDelivered &e{amount}x {item} &atoward {quest}&a (&e{progress}/{goal}&a)."
+collect-none: "<prefix>&cYou don't have any &e{item} &cin your inventory to deliver."
+
+list-header: "<prefix>&6Active Quests:"
+list-entry: "&7- [{period}] {quest} &7(&e{progress}/{goal}&7) {status}"
+
+top-header: "<prefix>&6=== Top Quest Completers ==="
+top-entry: "&e#{rank} &f{player} &7- &a{count} quests"
+top-empty: "<prefix>&7No quests have been completed yet."
+
+reset-done: "<prefix>&aReset quest progress for &e{player}&a."
+addprogress-done: "<prefix>&aAdded &e+{amount} &aprogress to &e{quest} &afor &e{player} &7({progress}/{goal})&a."
+reload-success: "<prefix>&aReloaded DailyQuests configuration and messages."

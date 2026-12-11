@@ -1,0 +1,10 @@
+# SimpleEconomy Configuration
+starting-balance: 100.0
+max-balance: 1000000000000.0
+
+currency-symbol: "$"
+currency-singular: "Dollar"
+currency-plural: "Dollars"
+
+# Allow resolving offline player names that have never joined using deterministic offline UUIDs
+allow-offline-players: true

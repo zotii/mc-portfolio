@@ -1,0 +1,22 @@
+default-radius: 8.0
+default-capture-time-seconds: 15
+score-interval-seconds: 10
+points-per-interval: 5
+bossbar-radius-buffer: 6.0
+decay-when-empty: true
+allow-offline-players: true
+auto-save-interval-seconds: 60
+top-limit: 10
+
+sounds:
+  start: "block.note_block.pling"
+  captured: "entity.player.levelup"
+  contested: "block.note_block.bass"
+  neutralized: "block.beacon.deactivate"
+
+bossbar:
+  title-neutral: "&f{point} &7(Neutral)"
+  title-capturing: "{color}{point} &7- Capturing ({team}&7) &e{progress}%"
+  title-neutralizing: "{color}{point} &7- Neutralizing ({team}&7) &e{progress}%"
+  title-owned: "{color}{point} &7- Controlled by {color}{team}"
+  title-contested: "&e{point} &c- CONTESTED &7({progress}%)"

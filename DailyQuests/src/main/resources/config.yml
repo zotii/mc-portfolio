@@ -1,0 +1,100 @@
+# DailyQuests configuration
+gui:
+  title: "&6&lQuest Board &8(Daily & Weekly)"
+  size: 36
+
+sounds:
+  complete: "entity.player.levelup"
+  claim: "entity.experience_orb.pickup"
+
+quests:
+  # --- DAILY QUESTS ---
+  daily_miner:
+    period: DAILY
+    type: BLOCK_BREAK
+    target: STONE
+    goal: 64
+    icon: IRON_PICKAXE
+    display-name: "&aDaily Miner"
+    description: "Mine 64 Stone blocks."
+    reward-money: 200.0
+    reward-items:
+      - material: IRON_INGOT
+        amount: 8
+  daily_lumberjack:
+    period: DAILY
+    type: BLOCK_BREAK
+    target: OAK_LOG
+    goal: 32
+    icon: IRON_AXE
+    display-name: "&aLumberjack"
+    description: "Chop 32 Oak Logs."
+    reward-money: 150.0
+  daily_hunter:
+    period: DAILY
+    type: MOB_KILL
+    target: ZOMBIE
+    goal: 15
+    icon: IRON_SWORD
+    display-name: "&cZombie Hunter"
+    description: "Defeat 15 Zombies."
+    reward-money: 250.0
+  daily_angler:
+    period: DAILY
+    type: FISH
+    target: ANY
+    goal: 5
+    icon: FISHING_ROD
+    display-name: "&bRelaxed Angler"
+    description: "Catch 5 fish."
+    reward-money: 200.0
+  daily_deliver_wheat:
+    period: DAILY
+    type: COLLECT
+    target: WHEAT
+    goal: 32
+    icon: WHEAT
+    display-name: "&eHarvest Delivery"
+    description: "Click in GUI to deliver 32 Wheat."
+    reward-money: 300.0
+
+  # --- WEEKLY QUESTS ---
+  weekly_diamond_rush:
+    period: WEEKLY
+    type: BLOCK_BREAK
+    target: DIAMOND_ORE
+    goal: 12
+    icon: DIAMOND_PICKAXE
+    display-name: "&b&lWeekly Diamond Rush"
+    description: "Mine 12 Diamond Ore (natural only)."
+    reward-money: 1500.0
+    reward-items:
+      - material: DIAMOND
+        amount: 6
+  weekly_slayer:
+    period: WEEKLY
+    type: MOB_KILL
+    target: SKELETON
+    goal: 50
+    icon: BOW
+    display-name: "&5&lSkeleton Slayer"
+    description: "Defeat 50 Skeletons this week."
+    reward-money: 1200.0
+  weekly_artisan:
+    period: WEEKLY
+    type: CRAFT
+    target: BREAD
+    goal: 64
+    icon: CRAFTING_TABLE
+    display-name: "&6&lMaster Baker"
+    description: "Craft 64 Bread."
+    reward-money: 800.0
+  weekly_iron_supply:
+    period: WEEKLY
+    type: COLLECT
+    target: IRON_INGOT
+    goal: 64
+    icon: IRON_BLOCK
+    display-name: "&f&lIron Supply Contract"
+    description: "Click in GUI to deliver 64 Iron Ingots."
+    reward-money: 1800.0

@@ -1,0 +1,31 @@
+name: SimpleCrates
+version: '${version}'
+main: ua.portfolio.simplecrates.SimpleCratesPlugin
+api-version: '26.3'
+description: Crates, unforgeable PDC keys, animated spin GUI, reward preview, and daily streak rewards
+authors: [BeastsT]
+softdepend: [Vault, SimpleEconomy, PlaceholderAPI]
+
+commands:
+  crate:
+    description: Manage crates, preview rewards, view keys, and open crates
+    aliases: [crates, sc]
+    usage: /<command> <list|keys|preview|open|givekey|setblock|delblock|reload>
+  daily:
+    description: Claim your daily streak reward
+    aliases: [dailyreward]
+    usage: /<command>
+
+permissions:
+  simplecrates.use:
+    description: Allows viewing crates, previewing rewards, checking own keys, and opening crates
+    default: true
+  simplecrates.daily:
+    description: Allows claiming daily streak rewards via /daily
+    default: true
+  simplecrates.admin:
+    description: Grants administrative SimpleCrates commands (givekey, setblock, delblock, reload)
+    default: op
+    children:
+      simplecrates.use: true
+      simplecrates.daily: true

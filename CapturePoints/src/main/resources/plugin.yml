@@ -1,0 +1,34 @@
+name: CapturePoints
+version: '${version}'
+main: ua.portfolio.capturepoints.CapturePointsPlugin
+api-version: '26.3'
+description: Team-based PvP capture points plugin with BossBar progress, sounds, and leaderboard
+authors: [BeastsT]
+
+commands:
+  cp:
+    description: Manage and view capture points and teams
+    aliases: [capturepoints]
+    usage: /<command> <create|delete|list|top|team|reload|help>
+
+permissions:
+  capturepoints.use:
+    description: Allows viewing capture points and team lists
+    default: true
+  capturepoints.top:
+    description: Allows viewing the team score leaderboard
+    default: true
+  capturepoints.team.join:
+    description: Allows joining a team
+    default: true
+  capturepoints.team.leave:
+    description: Allows leaving your team
+    default: true
+  capturepoints.admin:
+    description: Grants administrative CapturePoints commands
+    default: op
+    children:
+      capturepoints.use: true
+      capturepoints.top: true
+      capturepoints.team.join: true
+      capturepoints.team.leave: true

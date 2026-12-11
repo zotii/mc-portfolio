@@ -1,0 +1,22 @@
+name: ShopGUI
+version: '${version}'
+main: ua.portfolio.shopgui.ShopGuiPlugin
+api-version: '26.3'
+description: Configurable category-based GUI shop with Vault economy integration
+authors: [BeastsT]
+softdepend: [Vault, SimpleEconomy]
+
+commands:
+  shop:
+    description: Open the server shop GUI or reload configuration
+    usage: /<command> [reload]
+
+permissions:
+  shopgui.use:
+    description: Allows opening and using the /shop GUI
+    default: true
+  shopgui.admin:
+    description: Allows reloading ShopGUI configuration (/shop reload)
+    default: op
+    children:
+      shopgui.use: true

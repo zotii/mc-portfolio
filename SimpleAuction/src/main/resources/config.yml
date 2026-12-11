@@ -1,0 +1,21 @@
+# SimpleAuction configuration
+auction:
+  min-price: 1.0
+  max-price: 10000000.0
+  listing-duration-hours: 48
+  listing-tax-percent: 2.0
+  sales-tax-percent: 5.0
+  default-max-listings: 5
+  expiry-check-seconds: 60
+  currency-symbol: "$"
+  blacklisted-materials:
+    - BEDROCK
+    - BARRIER
+    - COMMAND_BLOCK
+    - STRUCTURE_BLOCK
+
+gui:
+  market-title: "&6&lAuction House &8(Page {page}/{pages})"
+  confirm-title: "&8Confirm Purchase"
+  my-listings-title: "&e&lYour Active Listings"
+  claim-bin-title: "&b&lExpired & Unclaimed Items"

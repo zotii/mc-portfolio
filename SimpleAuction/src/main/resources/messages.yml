@@ -1,0 +1,30 @@
+prefix: "<dark_gray>[<gold>AuctionHouse<dark_gray>] <reset>"
+
+no-permission: "<prefix>&cYou do not have permission to do that."
+player-only: "<prefix>&cThis command can only be used by a player."
+economy-unavailable: "<prefix>&cEconomy plugin (Vault) is not available."
+
+usage-sell: "<prefix>&eUsage: &7/ah sell <price>"
+usage-search: "<prefix>&eUsage: &7/ah search <keyword>"
+deposit-failed: "<prefix>&cPurchase aborted: failed to pay seller. Your money was refunded."
+admin-cancelled-to-bin: "<prefix>&eCancelled &f{seller}'s &elisting and sent the item to their Claim Bin."
+hold-item: "<prefix>&cHold an item in your main hand to list it."
+item-blacklisted: "<prefix>&cYou cannot sell &e{item} &con the Auction House."
+invalid-price: "<prefix>&cPrice must be between &e{min} &cand &e{max}&c (max 2 decimals)."
+limit-reached: "<prefix>&cYou already have &e{current}/{max} &cactive listings."
+cannot-afford-tax: "<prefix>&cYou need &e{tax} &cto cover the listing fee."
+
+listed-success: "<prefix>&aListed &e{amount}x {item} &afor &e{price}&a! (Listing fee: &7{tax}&a)"
+cannot-buy-own: "<prefix>&cYou cannot buy your own listing. Cancel it from Your Listings instead."
+already-sold: "<prefix>&cThat listing is no longer available (already sold or expired)."
+not-enough-money: "<prefix>&cYou need &e{price} &cto buy this item."
+bought-success: "<prefix>&aPurchased &e{amount}x {item} &afor &e{price}&a!"
+bought-to-claimbin: "<prefix>&eYour inventory was full; item was placed in &b/ah expired&e."
+seller-sold-notify: "<prefix>&a{buyer} &7bought your &e{amount}x {item} &7for &a{payout} &7(after tax)!"
+
+listing-cancelled: "<prefix>&eCancelled listing and returned your item."
+item-claimed: "<prefix>&aClaimed &e{amount}x {item} &afrom your Claim Bin!"
+inventory-full: "<prefix>&cFree up an inventory slot before claiming this item."
+
+stats-summary: "<prefix>&6Auction House: &e{active} &7active listings, &b{claimable} &7items in claim bins."
+reload-success: "<prefix>&aReloaded SimpleAuction configuration and messages."

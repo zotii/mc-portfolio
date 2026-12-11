@@ -1,0 +1,53 @@
+name: SimpleEconomy
+version: '${version}'
+main: ua.portfolio.simpleeconomy.SimpleEconomyPlugin
+api-version: '26.3'
+description: Lightweight SQLite economy plugin with Vault support
+authors: [BeastsT]
+softdepend: [Vault, PlaceholderAPI]
+loadbefore: [ShopGUI]
+
+commands:
+  balance:
+    description: Check your own or another player's balance
+    aliases: [bal, money]
+    usage: /<command> [player]
+    permission: simpleeconomy.balance
+  baltop:
+    description: View the richest players leaderboard
+    aliases: [balancetop, moneytop]
+    usage: /<command> [limit]
+    permission: simpleeconomy.baltop
+  pay:
+    description: Send money to another player
+    usage: /<command> <player> <amount>
+    permission: simpleeconomy.pay
+  eco:
+    description: Admin economy management command
+    usage: /<command> <give|take|set> <player> <amount>
+    permission: simpleeconomy.eco
+
+permissions:
+  simpleeconomy.balance:
+    description: Allows checking your own balance
+    default: true
+  simpleeconomy.baltop:
+    description: Allows viewing the /baltop leaderboard
+    default: true
+  simpleeconomy.balance.others:
+    description: Allows checking another player's balance
+    default: op
+  simpleeconomy.pay:
+    description: Allows paying other players
+    default: true
+  simpleeconomy.eco:
+    description: Allows administrative economy commands
+    default: op
+  simpleeconomy.admin:
+    description: Grants all SimpleEconomy permissions
+    default: op
+    children:
+      simpleeconomy.balance: true
+      simpleeconomy.balance.others: true
+      simpleeconomy.pay: true
+      simpleeconomy.eco: true

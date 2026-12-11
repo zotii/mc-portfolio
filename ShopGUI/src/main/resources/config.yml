@@ -1,0 +1,177 @@
+gui:
+  main-title: "&6&lServer Shop"
+  main-size: 27
+  filler:
+    enabled: true
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+  back-button:
+    material: ARROW
+    name: "&c&lBack"
+    lore:
+      - "&7Return to categories"
+
+categories:
+  blocks:
+    name: "&a&lBuilding Blocks"
+    icon: GRASS_BLOCK
+    slot: 10
+    permission: ""
+    title: "&8Shop &7> &aBlocks"
+    size: 27
+    back-slot: 22
+    items:
+      oak_log:
+        material: OAK_LOG
+        amount: 16
+        slot: 10
+        buy-price: 32.0
+        sell-price: 8.0
+        name: "&eOak Log"
+        lore:
+          - "&7Sturdy timber for building."
+      cobblestone:
+        material: COBBLESTONE
+        amount: 64
+        slot: 11
+        buy-price: 32.0
+        sell-price: 8.0
+        name: "&7Cobblestone"
+      stone_bricks:
+        material: STONE_BRICKS
+        amount: 32
+        slot: 12
+        buy-price: 40.0
+        sell-price: 10.0
+      glass:
+        material: GLASS
+        amount: 16
+        slot: 13
+        buy-price: 24.0
+        sell-price: 6.0
+      torch:
+        material: TORCH
+        amount: 16
+        slot: 14
+        buy-price: 16.0
+        sell-price: 4.0
+
+  tools:
+    name: "&b&lTools & Gear"
+    icon: DIAMOND_PICKAXE
+    slot: 12
+    permission: ""
+    title: "&8Shop &7> &bTools & Gear"
+    size: 27
+    back-slot: 22
+    items:
+      iron_pickaxe:
+        material: IRON_PICKAXE
+        amount: 1
+        slot: 10
+        buy-price: 150.0
+        sell-price: 35.0
+      iron_sword:
+        material: IRON_SWORD
+        amount: 1
+        slot: 11
+        buy-price: 120.0
+        sell-price: 30.0
+      diamond_pickaxe:
+        material: DIAMOND_PICKAXE
+        amount: 1
+        slot: 12
+        buy-price: 750.0
+        sell-price: 180.0
+      shield:
+        material: SHIELD
+        amount: 1
+        slot: 13
+        buy-price: 100.0
+        sell-price: 25.0
+      bow:
+        material: BOW
+        amount: 1
+        slot: 14
+        buy-price: 140.0
+        sell-price: 35.0
+      arrow:
+        material: ARROW
+        amount: 16
+        slot: 15
+        buy-price: 32.0
+        sell-price: 8.0
+
+  food:
+    name: "&6&lFood"
+    icon: COOKED_BEEF
+    slot: 14
+    permission: ""
+    title: "&8Shop &7> &6Food"
+    size: 27
+    back-slot: 22
+    items:
+      bread:
+        material: BREAD
+        amount: 8
+        slot: 11
+        buy-price: 24.0
+        sell-price: 6.0
+      cooked_beef:
+        material: COOKED_BEEF
+        amount: 8
+        slot: 12
+        buy-price: 48.0
+        sell-price: 12.0
+      golden_apple:
+        material: GOLDEN_APPLE
+        amount: 1
+        slot: 14
+        buy-price: 250.0
+        sell-price: 60.0
+      cake:
+        material: CAKE
+        amount: 1
+        slot: 15
+        buy-price: 80.0
+        sell-price: 20.0
+
+  ores:
+    name: "&d&lOres & Minerals"
+    icon: DIAMOND
+    slot: 16
+    permission: ""
+    title: "&8Shop &7> &dOres & Minerals"
+    size: 27
+    back-slot: 22
+    items:
+      coal:
+        material: COAL
+        amount: 16
+        slot: 10
+        buy-price: 64.0
+        sell-price: 16.0
+      iron_ingot:
+        material: IRON_INGOT
+        amount: 8
+        slot: 11
+        buy-price: 120.0
+        sell-price: 30.0
+      gold_ingot:
+        material: GOLD_INGOT
+        amount: 8
+        slot: 12
+        buy-price: 200.0
+        sell-price: 50.0
+      diamond:
+        material: DIAMOND
+        amount: 1
+        slot: 14
+        buy-price: 300.0
+        sell-price: 75.0
+      emerald:
+        material: EMERALD
+        amount: 1
+        slot: 15
+        buy-price: 350.0
+        sell-price: 85.0
