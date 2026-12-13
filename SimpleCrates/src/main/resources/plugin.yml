@@ -1,7 +1,7 @@
 name: SimpleCrates
 version: '${version}'
 main: ua.portfolio.simplecrates.SimpleCratesPlugin
-api-version: '26.3'
+api-version: '1.21'
 description: Crates, unforgeable PDC keys, animated spin GUI, reward preview, and daily streak rewards
 authors: [BeastsT]
 softdepend: [Vault, SimpleEconomy, PlaceholderAPI]

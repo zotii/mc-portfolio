@@ -1,7 +1,7 @@
 name: ShopGUI
 version: '${version}'
 main: ua.portfolio.shopgui.ShopGuiPlugin
-api-version: '26.3'
+api-version: '1.21'
 description: Configurable category-based GUI shop with Vault economy integration
 authors: [BeastsT]
 softdepend: [Vault, SimpleEconomy]

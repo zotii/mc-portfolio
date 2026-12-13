@@ -1,7 +1,7 @@
 name: SimpleAuction
 version: '${version}'
 main: ua.portfolio.simpleauction.SimpleAuctionPlugin
-api-version: '26.3'
+api-version: '1.21'
 description: Player Auction House (/ah) with SQLite ItemStack serialization, atomic anti-dupe, pagination, taxes, and Vault integration
 authors: [BeastsT]
 softdepend: [Vault, SimpleEconomy, PlaceholderAPI]

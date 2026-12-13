@@ -1,6 +1,6 @@
 # SimpleEconomy
 
-Lightweight economy plugin for **Paper 26.3** (Java 25). Player balances are stored in a local **SQLite** database (WAL mode, async single-writer thread), and the plugin registers itself as a **Vault** economy provider so any Vault-compatible plugin (e.g. ShopGUI) can use it.
+Lightweight economy plugin for **Paper / Purpur `1.21.4 – 26.3`** (Java 21+). Player balances are stored in a local **SQLite** database (WAL mode, async single-writer thread), and the plugin registers itself as a **Vault** economy provider so any Vault-compatible plugin (e.g. ShopGUI) can use it.
 
 ## Features
 - SQLite storage (`plugins/SimpleEconomy/economy.db`) – no external database needed
@@ -12,7 +12,7 @@ Lightweight economy plugin for **Paper 26.3** (Java 25). Player balances are sto
 - All messages in `messages.yml` with `&` color codes, `&#RRGGBB` hex and MiniMessage tags
 
 ## Requirements
-- Paper 26.3+, Java 25
+- Paper / Purpur `1.21.4 – 26.3`, Java 21+ (compiled against Paper `1.21.4` API as Java 21 bytecode; verified live on Paper `26.3`)
 - Optional: [VaultUnlocked](https://modrinth.com/plugin/vaultunlocked) (or Vault) for integration with other plugins
 
 ## Commands

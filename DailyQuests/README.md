@@ -1,6 +1,6 @@
 # DailyQuests
 
-Daily & weekly **Quest Board GUI** plugin for **Paper 26.3** (Java 25) with automatic UTC daily/weekly rotation, placed-block anti-farm protection, SQLite storage, lifetime leaderboard, and Vault rewards.
+Daily & weekly **Quest Board GUI** plugin for **Paper / Purpur `1.21.4 – 26.3`** (Java 21+) with automatic UTC daily/weekly rotation, placed-block anti-farm protection, SQLite storage, lifetime leaderboard, and Vault rewards.
 
 ## Features
 - **Interactive Quest Board GUI (`/quests`)** displaying active Daily and Weekly quests with visual progress bars and click-to-claim / click-to-deliver actions
@@ -11,7 +11,7 @@ Daily & weekly **Quest Board GUI** plugin for **Paper 26.3** (Java 25) with auto
 - **Rewards & PlaceholderAPI:** Vault cash (`SimpleEconomy`), item stacks, console commands, `/quests top` leaderboard, and optional PlaceholderAPI (`%dailyquests_completed%`, `%dailyquests_progress_<id>%`, `%dailyquests_goal_<id>%`)
 
 ## Requirements
-- Paper 26.3+, Java 25
+- Paper / Purpur `1.21.4 – 26.3`, Java 21+ (compiled against Paper `1.21.4` API as Java 21 bytecode; verified live on Paper `26.3`)
 - Optional: Vault / VaultUnlocked + an economy plugin (e.g. `SimpleEconomy`)
 
 ## Commands

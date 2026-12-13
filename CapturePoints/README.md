@@ -1,6 +1,6 @@
 # CapturePoints
 
-Team-based **capture point** plugin for PvP / war servers on **Paper 26.3** (Java 25). Admins place points; teams capture them by standing inside the radius. Progress is shown in a **BossBar**, with sounds and chat announcements. Owning teams earn score every N seconds, and `/cp top` shows the leaderboard.
+Team-based **capture point** plugin for PvP / war servers on **Paper / Purpur `1.21.4 – 26.3`** (Java 21+). Admins place points; teams capture them by standing inside the radius. Progress is shown in a **BossBar**, with sounds and chat announcements. Owning teams earn score every N seconds, and `/cp top` shows the leaderboard.
 
 ## Features
 - `/cp create <name>` creates a point at the admin's location

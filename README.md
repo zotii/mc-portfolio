@@ -1,6 +1,6 @@
-# Minecraft Paper 26.3 Plugin Portfolio (`mc-portfolio`)
+# Minecraft Paper Plugin Portfolio (`mc-portfolio`)
 
-A production-ready suite of **6 lightweight, SQLite + Vault integrated Java 25 plugins** built specifically for **Paper `26.3`** — engineered for SMP, Economy, Skyblock, Prison, and PvP/War servers.
+A production-ready suite of **6 lightweight, SQLite + Vault integrated Java 21+ plugins** built for **Paper / Purpur `1.21.4 – 26.3`** — engineered for SMP, Economy, Skyblock, Prison, and PvP/War servers.
 
 Zero NMS hacks. Zero floating-point currency drift. Atomic anti-dupe guarantees. Every plugin ships with automated JUnit 6 + MockBukkit tests and live Paper `26.3` restart-persistence verification.
 
@@ -44,7 +44,7 @@ Zero NMS hacks. Zero floating-point currency drift. Atomic anti-dupe guarantees.
 
 ## Tech Stack & Engineering Standards
 
-- **Target Platform:** Paper `26.3` (`api-version: '26.3'`), Java 25 (Eclipse Temurin LTS), Gradle `9.9.3` (Kotlin DSL)
+- **Target Platform:** Paper / Purpur `1.21.4 – 26.3` (`api-version: '1.21'`, compiled strictly against Paper `1.21.4` API as Java 21 bytecode; verified live on Paper `26.3`), Gradle `9.9.3` (Kotlin DSL)
 - **Economy Bridge:** Vault / VaultUnlocked `2.20`
 - **Persistence:** SQLite WAL mode with integer-cent currency arithmetic and atomic SQL guards (`WHERE claimed = 0`, `WHERE status = 'ACTIVE'`)
 - **Messaging:** Adventure API (`MiniMessage` + `&` / `&#RRGGBB` hex codes) with injection-safe placeholder substitution
@@ -65,8 +65,8 @@ cd SimpleCrates
 
 ## Custom Plugin Commissions
 
-Looking for a custom **Paper `26.3`** plugin (or `1.21.x` backport on request) — GUIs, async SQLite/MySQL systems, Vault economies, PlaceholderAPI hooks, crates, quests, or PvP events?
-- Clean, maintainable Java 25 source code with automated JUnit + MockBukkit tests and English documentation
+Looking for a custom **Paper / Purpur `1.21.4 – 26.3`** plugin — GUIs, async SQLite/MySQL systems, Vault economies, PlaceholderAPI hooks, crates, quests, or PvP events?
+- Clean, maintainable Java 21+ source code with automated JUnit + MockBukkit tests and English documentation
 - Verified live on a Paper `26.3` server before delivery (zero console errors)
 - Transparent fixed pricing — **pay only after testing a live demo on my test server** (for commissions under `$100`)
 

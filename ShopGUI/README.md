@@ -1,6 +1,6 @@
 # ShopGUI
 
-Configurable, category-based **GUI shop** for **Paper 26.3** (Java 25). Players open `/shop`, pick a category, and buy (left-click) or sell (right-click) items. Payments go through **Vault**, so it works with SimpleEconomy or any other Vault economy.
+Configurable, category-based **GUI shop** for **Paper / Purpur `1.21.4 – 26.3`** (Java 21+). Players open `/shop`, pick a category, and buy (left-click) or sell (right-click) items. Payments go through **Vault**, so it works with SimpleEconomy or any other Vault economy.
 
 ## Features
 - Main menu with categories → category menu with items → back button
@@ -14,7 +14,7 @@ Configurable, category-based **GUI shop** for **Paper 26.3** (Java 25). Players 
 - Colored messages in `messages.yml` (`&` codes, `&#RRGGBB`, MiniMessage)
 
 ## Requirements
-- Paper 26.3+, Java 25
+- Paper / Purpur `1.21.4 – 26.3`, Java 21+ (compiled against Paper `1.21.4` API as Java 21 bytecode; verified live on Paper `26.3`)
 - Vault/VaultUnlocked + an economy plugin (e.g. SimpleEconomy)
 
 ## Commands

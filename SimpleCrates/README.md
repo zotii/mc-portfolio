@@ -1,6 +1,6 @@
 # SimpleCrates
 
-Crate & daily-reward plugin for **Paper 26.3** (Java 25) with unforgeable **PersistentDataContainer (PDC)** physical keys, SQLite virtual keys, animated roulette spin GUI, reward preview GUI, world crate block protection, and Vault economy payouts.
+Crate & daily-reward plugin for **Paper / Purpur `1.21.4 – 26.3`** (Java 21+) with unforgeable **PersistentDataContainer (PDC)** physical keys, SQLite virtual keys, animated roulette spin GUI, reward preview GUI, world crate block protection, and Vault economy payouts.
 
 ## Features
 - **Multiple configurable crates** (`vote`, `mythic`, or any custom crate in `config.yml`) with weighted random drops
@@ -12,7 +12,7 @@ Crate & daily-reward plugin for **Paper 26.3** (Java 25) with unforgeable **Pers
 - **Daily Streak Rewards (`/daily`) & PlaceholderAPI:** 7-day cycle with cash, virtual keys, and items + optional PlaceholderAPI (`%simplecrates_keys_<crate>%`, `%simplecrates_daily_streak%`, `%simplecrates_daily_ready%`)
 
 ## Requirements
-- Paper 26.3+, Java 25
+- Paper / Purpur `1.21.4 – 26.3`, Java 21+ (compiled against Paper `1.21.4` API as Java 21 bytecode; verified live on Paper `26.3`)
 - Optional: Vault / VaultUnlocked + an economy plugin (e.g. `SimpleEconomy`) for cash rewards
 
 ## Commands

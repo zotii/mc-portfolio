@@ -1,6 +1,6 @@
 # SimpleAuction
 
-Player **Auction House (`/ah`)** plugin for **Paper 26.3** (Java 25) with full binary `ItemStack` serialization in SQLite, atomic anti-dupe purchasing, paginated/sortable GUI, confirmation screen, listing & sales taxes, per-rank listing limits, and an Expired/Claim Bin.
+Player **Auction House (`/ah`)** plugin for **Paper / Purpur `1.21.4 – 26.3`** (Java 21+) with full binary `ItemStack` serialization in SQLite, atomic anti-dupe purchasing, paginated/sortable GUI, confirmation screen, listing & sales taxes, per-rank listing limits, and an Expired/Claim Bin.
 
 ## Features
 - **Full `ItemStack` fidelity & async SQLite:** stores items via Paper's `serializeAsBytes()` / `deserializeBytes()` in a RAM-cached, single-writer async SQLite WAL store (`auction.db`, zero main-thread DB I/O) — preserves enchants, lore, trims, durability, shulker contents, and PDC tags, with corrupt-BLOB safety
@@ -11,7 +11,7 @@ Player **Auction House (`/ah`)** plugin for **Paper 26.3** (Java 25) with full b
 - **Economy controls & PlaceholderAPI:** configurable min/max price, listing fee %, sales tax %, material blacklist, per-rank listing limits (`simpleauction.limit.<N>`), and optional PlaceholderAPI (`%simpleauction_active%`, `%simpleauction_my_listings%`, `%simpleauction_claim_bin%`)
 
 ## Requirements
-- Paper 26.3+, Java 25
+- Paper / Purpur `1.21.4 – 26.3`, Java 21+ (compiled against Paper `1.21.4` API as Java 21 bytecode; verified live on Paper `26.3`)
 - Vault / VaultUnlocked + an economy plugin (e.g. `SimpleEconomy`)
 
 ## Commands

@@ -1,7 +1,7 @@
 name: DailyQuests
 version: '${version}'
 main: ua.portfolio.dailyquests.DailyQuestsPlugin
-api-version: '26.3'
+api-version: '1.21'
 description: Daily and weekly quest board GUI with anti-farm tracking, SQLite storage, and Vault rewards
 authors: [BeastsT]
 softdepend: [Vault, SimpleEconomy, PlaceholderAPI]

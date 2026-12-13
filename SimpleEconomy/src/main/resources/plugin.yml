@@ -1,7 +1,7 @@
 name: SimpleEconomy
 version: '${version}'
 main: ua.portfolio.simpleeconomy.SimpleEconomyPlugin
-api-version: '26.3'
+api-version: '1.21'
 description: Lightweight SQLite economy plugin with Vault support
 authors: [BeastsT]
 softdepend: [Vault, PlaceholderAPI]
