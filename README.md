@@ -1,6 +1,6 @@
 # Minecraft Paper Plugin Portfolio (`mc-portfolio`)
 
-A production-ready suite of **6 lightweight, SQLite + Vault integrated Java 21+ plugins** built for **Paper / Purpur `1.21.4 – 26.3`** — engineered for SMP, Economy, Skyblock, Prison, and PvP/War servers.
+A production-ready suite of **6 lightweight, SQLite + Vault integrated Java 21+ plugins** built for **Paper / Purpur `1.21.4 – 26.3`** plus a **Python Discord companion bot** — engineered for SMP, Economy, Skyblock, Prison, and PvP/War servers.
 
 Zero NMS hacks. Zero floating-point currency drift. Atomic anti-dupe guarantees. Every plugin ships with automated JUnit 6 + MockBukkit tests and live Paper `26.3` restart-persistence verification.
 
@@ -16,8 +16,9 @@ Zero NMS hacks. Zero floating-point currency drift. Atomic anti-dupe guarantees.
 | [**ShopGUI**](./ShopGUI/README.md) | Server Economy / Shop | YAML + Vault | `/shop` multi-category GUI with hidden filler tooltips & attributes, buy/sell with proportional refund & rollback safety, full click/drag exploit blocking, `/shop reload` | 26/26 PASS |
 | [**SimpleEconomy**](./SimpleEconomy/README.md) | Core Economy | Async SQLite (WAL) | Integer-cent (`long`) balances, async single-writer thread, Vault provider, `/balance`, `/baltop`, `/pay`, `/eco give\|take\|set`, shutdown write-barrier, PlaceholderAPI | 16/16 PASS |
 | [**CapturePoints**](./CapturePoints/README.md) | PvP / War Events | YAML | `/cp create`, 3-state capture engine (Capture / Neutralize / Contested), BossBar progress, sounds, periodic team scoring, `/cp top` | 24/24 PASS |
+| [**DiscordBridgeBot**](./DiscordBridgeBot/README.md) | MC ↔ Discord Bot | Python + Read-Only SQLite | Live SLP `/status`, read-only `/baltop` & `/balance` (`SimpleEconomy`) + `/ahstats` (`SimpleAuction`), `/link` verification, persistent `/ticketpanel` with `.txt` transcripts | 14/14 PASS |
 
-**Total Automated Coverage:** **85/85** JUnit 6 + MockBukkit unit/integration tests + **56/56** live headless Paper `26.3` E2E checks + two-pass 7-plugin live boot & restart persistence verification (**0 `ERROR` / `FATAL` / stacktraces**) + **live in-game Paper `26.3` client verification**.
+**Total Automated Coverage:** **85/85** JUnit 6 + MockBukkit Java tests + **14/14** `pytest` Python tests (**DiscordBridgeBot**) + **56/56** live headless Paper `26.3` E2E checks + two-pass 7-plugin live boot & restart persistence verification (**0 `ERROR` / `FATAL` / stacktraces**).
 
 ---
 
@@ -65,7 +66,7 @@ cd SimpleCrates
 
 ## Custom Plugin Commissions
 
-Looking for a custom **Paper / Purpur `1.21.4 – 26.3`** plugin — GUIs, async SQLite/MySQL systems, Vault economies, PlaceholderAPI hooks, crates, quests, or PvP events?
+Looking for a custom **Paper / Purpur `1.21.4 – 26.3`** plugin or **MC ↔ Discord companion bot bundle** — GUIs, async SQLite/MySQL systems, Vault economies, PlaceholderAPI hooks, crates, quests, tickets, or PvP events?
 - Clean, maintainable Java 21+ source code with automated JUnit + MockBukkit tests and English documentation
 - Verified live on a Paper `26.3` server before delivery (zero console errors)
 - Transparent fixed pricing — **pay only after testing a live demo on my test server** (for commissions under `$100`)
