@@ -1,6 +1,6 @@
 # Minecraft Paper Plugin Portfolio (`mc-portfolio`)
 
-A production-ready suite of **6 lightweight, SQLite + Vault integrated Java 21+ plugins** built for **Paper / Purpur `1.21.4 – 26.3`** plus a **Python Discord companion bot** — engineered for SMP, Economy, Skyblock, Prison, and PvP/War servers.
+A production-ready suite of **7 lightweight, SQLite + Vault integrated Java 21+ plugins** built for **Paper / Purpur `1.21.4 – 26.3`** plus a **Python Discord companion bot** — engineered for SMP, Economy, Skyblock, Prison, and PvP/War servers.
 
 Zero NMS hacks. Zero floating-point currency drift. Atomic anti-dupe guarantees. Every plugin ships with automated JUnit 6 + MockBukkit tests and live Paper `26.3` restart-persistence verification.
 
@@ -16,9 +16,10 @@ Zero NMS hacks. Zero floating-point currency drift. Atomic anti-dupe guarantees.
 | [**ShopGUI**](./ShopGUI/README.md) | Server Economy / Shop | YAML + Vault | `/shop` multi-category GUI with hidden filler tooltips & attributes, buy/sell with proportional refund & rollback safety, full click/drag exploit blocking, `/shop reload` | 26/26 PASS |
 | [**SimpleEconomy**](./SimpleEconomy/README.md) | Core Economy | Async SQLite (WAL) | Integer-cent (`long`) balances, async single-writer thread, Vault provider, `/balance`, `/baltop`, `/pay`, `/eco give\|take\|set`, shutdown write-barrier, PlaceholderAPI | 16/16 PASS |
 | [**CapturePoints**](./CapturePoints/README.md) | PvP / War Events | YAML | `/cp create`, 3-state capture engine (Capture / Neutralize / Contested), BossBar progress, sounds, periodic team scoring, `/cp top` | 24/24 PASS |
+| [**SimpleBounties**](./SimpleBounties/README.md) | PvP / Economy Sink | Async SQLite (WAL) | `/bounty` 54-slot GUI board with Player Heads & sort toggle, stacked bounties, creation/claim taxes, atomic kill claim + rollback, same-IP anti-farm, victim head drops, `/bounty top`, PlaceholderAPI | 10/10 PASS |
 | [**DiscordBridgeBot**](./DiscordBridgeBot/README.md) | MC ↔ Discord Bot | Python + Read-Only SQLite | Live SLP `/status`, read-only `/baltop` & `/balance` (`SimpleEconomy`) + `/ahstats` (`SimpleAuction`), `/link` verification, persistent `/ticketpanel` with `.txt` transcripts | 14/14 PASS |
 
-**Total Automated Coverage:** **85/85** JUnit 6 + MockBukkit Java tests + **14/14** `pytest` Python tests (**DiscordBridgeBot**) + **56/56** live headless Paper `26.3` E2E checks + two-pass 7-plugin live boot & restart persistence verification (**0 `ERROR` / `FATAL` / stacktraces**).
+**Total Automated Coverage:** **95/95** JUnit 6 + MockBukkit Java tests + **14/14** `pytest` Python tests (**DiscordBridgeBot**) + **56/56** live headless Paper `26.3` E2E checks + two-pass 8-plugin live boot & restart persistence verification (**0 `ERROR` / `FATAL` / stacktraces**).
 
 ---
 

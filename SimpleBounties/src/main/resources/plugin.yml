@@ -1,0 +1,27 @@
+name: SimpleBounties
+version: '${version}'
+main: ua.portfolio.simplebounties.SimpleBountiesPlugin
+api-version: '1.21'
+description: Async SQLite player bounty board GUI (/bounty) with creation tax, anti-farm same-IP guard, victim head drops, hunter leaderboard, Vault, and PlaceholderAPI
+authors: [BeastsT]
+softdepend: [Vault, SimpleEconomy, PlaceholderAPI]
+
+commands:
+  bounty:
+    description: Open the Bounty Board GUI, set/check bounties, view top hunters, or reload config
+    aliases: [bounties, sb]
+    usage: /<command> [set <player> <amount>|check <player>|top|remove <player>|reload]
+
+permissions:
+  simplebounties.use:
+    description: Allows browsing /bounty GUI, checking bounties, and viewing /bounty top
+    default: true
+  simplebounties.set:
+    description: Allows placing bounties with /bounty set <player> <amount>
+    default: true
+  simplebounties.admin:
+    description: Allows removing bounties and reloading SimpleBounties config
+    default: op
+    children:
+      simplebounties.use: true
+      simplebounties.set: true

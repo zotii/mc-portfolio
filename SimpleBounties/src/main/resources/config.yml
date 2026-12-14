@@ -1,0 +1,16 @@
+currency-symbol: "$"
+min-bounty: 50.0
+max-bounty: 1000000.0
+creation-tax-percent: 5.0
+claim-tax-percent: 0.0
+expiry-hours: 168
+set-cooldown-seconds: 30
+anti-farm-same-ip: true
+drop-victim-head: true
+broadcast-set: true
+broadcast-claim: true
+gui-title: "<dark_gray><bold>Bounty Board</bold> <gray>(Page {page})</gray>"
+sounds:
+  bounty-set: "entity.player.levelup"
+  bounty-claim: "entity.player.levelup"
+  gui-click: "ui.button.click"
